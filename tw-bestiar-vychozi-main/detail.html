@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail - Kostlivec – klíčník | Bestiář</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .card-img-bottom {
+            max-height: 400px;
+            object-fit: contain;
+            background-color: #ffffff;
+            padding: 20px;
+        }
+
+        .card {
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #212529;
+        }
+
+        .border-secondary {
+            border-color: #6c757d !important;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigační pruh - tmavá barva -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <!-- Název stránky - odkaz na domovskou stránku -->
+            <a class="navbar-brand fw-bold" href="index.html">
+                📖 Bestiář
+            </a>
+            
+            <!-- Hamburger menu pro mobilní zařízení -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Menu položky -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://spskt.cz/spskt/" target="_blank" rel="noopener noreferrer">
+                            SPŠKT
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://github.com/machovaa" target="_blank" rel="noopener noreferrer">
+                            Můj git
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-danger text-white py-4">
+        <div class="container-fluid">
+            <div class="d-flex justify-content-between align-items-center">
+                <h1 class="mb-0">Bestiář</h1>
+                <a href="index.html" class="btn btn-light btn-sm">
+                    ← Zpět na seznam
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="py-5">
+        <div class="container-fluid px-3">
+            <div class="row">
+                <!-- Levý sloupec - primární info (2/3 šírky) -->
+                <div class="col-lg-8 mb-4">
+                    <div class="card border-2 border-secondary">
+                        <div class="card-body bg-secondary bg-opacity-10">
+                            <h1 class="display-5 fw-bold mb-3">Kostlivec – klíčník</h1>
+                            
+                            <!-- Tagy/kategorie -->
+                            <div class="mb-4">
+                                <span class="badge bg-secondary me-2">nemrtvý</span>
+                                <span class="badge bg-secondary me-2">strážce</span>
+                                <span class="badge bg-danger">nebezpečný</span>
+                            </div>
+
+                            <!-- Popis -->
+                            <h3 class="mt-4 mb-3 border-bottom border-secondary pb-2">Popis</h3>
+                            <p class="lead">Hlídá temné chodby a staré hrobky. Nepotřebuje zbraň, jeho ruce stačí.</p>
+                            <p>
+                                Kostlivci – klíčníci jsou nesmírně staré nemrtvé bytosti, které sloužily jako strážcové pokladnic a chrámů. 
+                                Jejich těla jsou složena ze starých kostí, spojených temnou magií, která je drží pohromadě. Jejich dlouhé prsty 
+                                jsou schopné otevřít jakýkoli zámek a jejich fyzická síla je devastující. Náležejí ke starým vězňům, 
+                                chráněním kletbou faraona a nezmírným utrpením věků.
+                            </p>
+
+                            <!-- Statistiky -->
+                            <h3 class="mt-4 mb-3 border-bottom border-secondary pb-2">Statistiky</h3>
+                            <div class="row g-2">
+                                <div class="col-md-6">
+                                    <div class="p-3 bg-white rounded border">
+                                        <h6 class="text-secondary">Síla (STR)</h6>
+                                        <p class="display-6 mb-0 text-danger fw-bold">16</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="p-3 bg-white rounded border">
+                                        <h6 class="text-secondary">Obratnost (DEX)</h6>
+                                        <p class="display-6 mb-0 text-success fw-bold">12</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="p-3 bg-white rounded border">
+                                        <h6 class="text-secondary">Odolnost (CON)</h6>
+                                        <p class="display-6 mb-0 text-info fw-bold">15</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="p-3 bg-white rounded border">
+                                        <h6 class="text-secondary">Inteligence (INT)</h6>
+                                        <p class="display-6 mb-0 text-primary fw-bold">10</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="p-3 bg-white rounded border">
+                                        <h6 class="text-secondary">Moudrost (WIS)</h6>
+                                        <p class="display-6 mb-0 text-warning fw-bold">8</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="p-3 bg-white rounded border">
+                                        <h6 class="text-secondary">Charisma (CHA)</h6>
+                                        <p class="display-6 mb-0 text-secondary fw-bold">5</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Schopnosti -->
+                            <h3 class="mt-4 mb-3 border-bottom border-secondary pb-2">Schopnosti</h3>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item bg-transparent">
+                                    <strong>Imunita na jedovatost:</strong> Není ohrožen jedemem ani nemocemi
+                                </li>
+                                <li class="list-group-item bg-transparent">
+                                    <strong>Otevírání zámků:</strong> Může otevřít jakýkoli zámek svými dlouhými prsty
+                                </li>
+                                <li class="list-group-item bg-transparent">
+                                    <strong>Tmavozor:</strong> Vidí dokonale v tme i bez světla
+                                </li>
+                                <li class="list-group-item bg-transparent">
+                                    <strong>Nemrtvá povaha:</strong> Nepotřebuje dýchat, spát ani jíst
+                                </li>
+                                <li class="list-group-item bg-transparent">
+                                    <strong>Silné údery:</strong> Jeho holé pěsti jsou stejně nebezpečné jako zbraně
+                                </li>
+                            </ul>
+
+                            <!-- Slabiny -->
+                            <h3 class="mt-4 mb-3 border-bottom border-secondary pb-2">Slabiny</h3>
+                            <div class="alert alert-warning" role="alert">
+                                <strong>Zranitelnost vůči zářivé energii:</strong> Taje se na slunci a palčivě mu škodí<br>
+                                <strong>Pomalost:</strong> Přestože silný, pohybuje se pomalu a nehbitě<br>
+                                <strong>Magické vlivy:</strong> Zneutralizování jeho kletby může vést k jeho zničení
+                            </div>
+                        </div>
+                        <!-- Obrázek na spodní straně -->
+                        <img src="skeleton-keyholder1.png" alt="Kostlivec – klíčník" class="card-img-bottom">
+                    </div>
+                </div>
+
+                <!-- Pravý sloupec - dodatečné informace (1/3 šírky) -->
+                <div class="col-lg-4">
+                    <!-- Informační box -->
+                    <div class="card border-2 border-danger mb-3">
+                        <div class="card-header bg-danger text-white">
+                            <h5 class="mb-0">Informace</h5>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">
+                                <strong>Životy (HP):</strong><br>
+                                <span class="badge bg-success">45 (7k10 + 14)</span>
+                            </li>
+                            <li class="list-group-item">
+                                <strong>Třída obrany (AC):</strong><br>
+                                <span class="badge bg-primary">17</span>
+                            </li>
+                            <li class="list-group-item">
+                                <strong>Rychlost:</strong><br>
+                                <span class="badge bg-info">20 stop (6 metrů)</span>
+                            </li>
+                            <li class="list-group-item">
+                                <strong>Challenge:</strong><br>
+                                <span class="badge bg-warning text-dark">3 (700 XP)</span>
+                            </li>
+                            <li class="list-group-item">
+                                <strong>Align:</strong><br>
+                                <span class="badge bg-danger">Lawfully Evil</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Vybavení a zbraně -->
+                    <div class="card border-2 border-info mb-3">
+                        <div class="card-header bg-info text-white">
+                            <h5 class="mb-0">Vybavení</h5>
+                        </div>
+                        <div class="card-body">
+                            <h6 class="text-secondary">Zbraně:</h6>
+                            <ul class="small mb-3">
+                                <li>Holé pěsti (1k8 + 3)</li>
+                                <li>Dlouhé meče (1k8 + 3)</li>
+                            </ul>
+                            <h6 class="text-secondary">Vybavení:</h6>
+                            <ul class="small">
+                                <li>Antické klíče (sada)</li>
+                                <li>Železné řetězy</li>
+                                <li>Drahokamy a poklady</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Akce pro správu -->
+                    <div class="card border-2 border-secondary">
+                        <div class="card-header bg-secondary text-white">
+                            <h5 class="mb-0">Správa</h5>
+                        </div>
+                        <div class="card-body d-grid gap-2">
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#editModal">
+                                ✏️ Upravit
+                            </button>
+                            <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                                🗑️ Smazat
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal pro úpravu -->
+    <div class="modal fade" id="editModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content border-2 border-primary">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">Upravit - Kostlivec – klíčník</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-bold">Název tvora:</label>
+                            <input type="text" class="form-control" id="name" value="Kostlivec – klíčník">
+                        </div>
+                        <div class="mb-3">
+                            <label for="description" class="form-label fw-bold">Popis:</label>
+                            <textarea class="form-control" id="description" rows="3">Hlídá temné chodby a staré hrobky. Nepotřebuje zbraň, jeho ruce stačí.</textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label for="tags" class="form-label fw-bold">Tagy:</label>
+                            <input type="text" class="form-control" id="tags" value="nemrtvý, strážce">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zrušit</button>
+                    <button type="button" class="btn btn-primary">Uložit změny</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal pro smazání -->
+    <div class="modal fade" id="deleteModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content border-2 border-danger">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title">Potvrzení smazání</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Opravdu chcete smazat tvora <strong>Kostlivec – klíčník</strong>?</p>
+                    <p class="text-muted fst-italic">Tato akce je nevratná.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zrušit</button>
+                    <button type="button" class="btn btn-danger">Smazat</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bestiář</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .card-img-bottom {
+            max-height: 150px;
+            object-fit: contain;
+            background-color: #ffffff;
+            padding: 8px;
+        }
+        
+        .shadow-lg-custom {
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5) !important;
+        }
+
+        .card {
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        .card-body {
+            padding: 12px;
+        }
+
+        .card-title {
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .badge {
+            font-size: 0.7rem;
+            padding: 0.3rem 0.5rem;
+            margin-right: 0.3rem;
+        }
+
+        .card-text {
+            font-size: 0.85rem;
+            line-height: 1.3;
+            margin-bottom: 0.5rem;
+        }
+
+        .btn-group .btn {
+            padding: 0.4rem 0.6rem;
+            font-size: 0.75rem;
+            white-space: nowrap;
+        }
+
+        h1 {
+            font-size: 2rem;
+        }
+
+        .lead {
+            font-size: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigační pruh - tmavá barva -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <!-- Název stránky - odkaz na domovskou stránku -->
+            <a class="navbar-brand fw-bold" href="index.html">
+                📖 Bestiář
+            </a>
+            
+            <!-- Hamburger menu pro mobilní zařízení -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Menu položky -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://spskt.cz/spskt/" target="_blank" rel="noopener noreferrer">
+                            SPŠKT
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://github.com/machovaa" target="_blank" rel="noopener noreferrer">
+                            Můj git
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-danger text-white py-4">
+        <div class="container-fluid text-center">
+            <h1 class="fw-bold mb-1">Bestiář 📖</h1>
+            <p class="lead mb-0">Průvodce nebezpečnými tvory</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="py-3">
+        <div class="container-fluid px-2">
+            <div class="row g-2">
+
+                <!-- Goblin - S VELKÝM STÍNEM -->
+                <div class="col-xl-2 col-lg-3 col-md-6 col-12">
+                    <div class="card border-2 border-warning shadow-lg-custom">
+                        <div class="card-body bg-warning bg-opacity-25">
+                            <h2 class="card-title">Goblin</h2>
+                            <div class="mb-2">
+                                <span class="badge bg-warning text-dark">malý</span>
+                                <span class="badge bg-warning text-dark">zákeřný</span>
+                            </div>
+                            <p class="card-text">Žije ve smečkách a miluje přepady.</p>
+                        </div>
+                        <img src="goblin1.png" alt="Goblin" class="card-img-bottom">
+                    </div>
+                </div>
+
+                <!-- Kostlivec - šermíř -->
+                <div class="col-xl-2 col-lg-3 col-md-6 col-12">
+                    <div class="card border-2 border-secondary shadow-sm">
+                        <div class="card-body bg-secondary bg-opacity-10">
+                            <h2 class="card-title">Kostlivec – šermíř</h2>
+                            <div class="mb-2">
+                                <span class="badge bg-secondary">nemrtvý</span>
+                                <span class="badge bg-secondary">ozbrojený</span>
+                            </div>
+                            <p class="card-text">Oživlá kostra vycvičená v boji s mečem.</p>
+                        </div>
+                        <img src="skeleton-swordsman1.png" alt="Kostlivec – šermíř" class="card-img-bottom">
+                    </div>
+                </div>
+
+                <!-- Kostlivec - klíčník - S TLAČÍTKY (úkol 7) -->
+                <div class="col-xl-2 col-lg-3 col-md-6 col-12">
+                    <div class="card border-2 border-secondary shadow-sm">
+                        <div class="card-body bg-secondary bg-opacity-10">
+                            <h2 class="card-title">Kostlivec – klíčník</h2>
+                            <div class="mb-2">
+                                <span class="badge bg-secondary">nemrtvý</span>
+                                <span class="badge bg-secondary">strážce</span>
+                            </div>
+                            <p class="card-text">Hlídá temné chodby a staré hrobky.</p>
+                            
+                            <!-- 3 seskupená tlačítka bez mezer -->
+                            <div class="btn-group w-100 mt-2" role="group">
+                                <a href="detail.html" class="btn btn-success btn-sm">📋 Detail</a>
+                                <button type="button" class="btn btn-info btn-sm">Upravit</button>
+                                <button type="button" class="btn btn-danger btn-sm">Smazat</button>
+                            </div>
+                        </div>
+                        <img src="skeleton-keyholder1.png" alt="Kostlivec – klíčník" class="card-img-bottom">
+                    </div>
+                </div>
+
+                <!-- Král kostlivců -->
+                <div class="col-xl-2 col-lg-3 col-md-6 col-12">
+                    <div class="card border-2 border-danger shadow-sm">
+                        <div class="card-body bg-danger bg-opacity-10">
+                            <h2 class="card-title">Král kostlivců</h2>
+                            <div class="mb-2">
+                                <span class="badge bg-danger">boss</span>
+                                <span class="badge bg-danger">sekera</span>
+                                <span class="badge bg-danger">nemrtvý</span>
+                            </div>
+                            <p class="card-text">Vládce krypt. Obouruční sekera.</p>
+                        </div>
+                        <img src="skeleton-king.png" alt="Král kostlivců" class="card-img-bottom">
+                    </div>
+                </div>
+
+                <!-- Obří krysa -->
+                <div class="col-xl-2 col-lg-3 col-md-6 col-12">
+                    <div class="card border-2 border-info shadow-sm">
+                        <div class="card-body bg-info bg-opacity-10">
+                            <h2 class="card-title">Obří krysa</h2>
+                            <div class="mb-2">
+                                <span class="badge bg-info">zvíře</span>
+                                <span class="badge bg-info">rychlá</span>
+                            </div>
+                            <p class="card-text">Přerostlá a agresivní. Útočí ve smečkách.</p>
+                        </div>
+                        <img src="rat.png" alt="Obří krysa" class="card-img-bottom">
+                    </div>
+                </div>
+
+                <!-- Obří pavouk -->
+                <div class="col-xl-2 col-lg-3 col-md-6 col-12">
+                    <div class="card border-2 border-dark shadow-sm">
+                        <div class="card-body bg-secondary bg-opacity-5">
+                            <h2 class="card-title">Obří pavouk</h2>
+                            <div class="mb-2">
+                                <span class="badge bg-dark">jedovatý</span>
+                                <span class="badge bg-dark">tichý</span>
+                            </div>
+                            <p class="card-text">Skrývá se ve tmě a čeká na kořist.</p>
+                        </div>
+                        <img src="spider1.png" alt="Obří pavouk" class="card-img-bottom">
+                    </div>
+                </div>
+
+                <!-- Mumie -->
+                <div class="col-xl-2 col-lg-3 col-md-6 col-12">
+                    <div class="card border-2 border-warning shadow-sm">
+                        <div class="card-body bg-warning bg-opacity-10">
+                            <h2 class="card-title">Mumie</h2>
+                            <div class="mb-2">
+                                <span class="badge bg-warning text-dark">nemrtvá</span>
+                                <span class="badge bg-warning text-dark">prokletí</span>
+                            </div>
+                            <p class="card-text">Pomalu kráčí, ale její kletba je smrtelná.</p>
+                        </div>
+                        <img src="mummy1.png" alt="Mumie" class="card-img-bottom">
+                    </div>
+                </div>
+
+                <!-- Ork -->
+                <div class="col-xl-2 col-lg-3 col-md-6 col-12">
+                    <div class="card border-2 border-danger shadow-sm">
+                        <div class="card-body bg-danger bg-opacity-10">
+                            <h2 class="card-title">Ork</h2>
+                            <div class="mb-2">
+                                <span class="badge bg-danger">silný</span>
+                                <span class="badge bg-danger">brutální</span>
+                            </div>
+                            <p class="card-text">Když nemá co jíst, jí problém.</p>
+                        </div>
+                        <img src="ork1.png" alt="Ork" class="card-img-bottom">
+                    </div>
+                </div>
+
+                <!-- Harpyje -->
+                <div class="col-xl-2 col-lg-3 col-md-6 col-12">
+                    <div class="card border-2 border-primary shadow-sm">
+                        <div class="card-body bg-primary bg-opacity-10">
+                            <h2 class="card-title">Harpyje</h2>
+                            <div class="mb-2">
+                                <span class="badge bg-primary">létá</span>
+                                <span class="badge bg-primary">láká</span>
+                            </div>
+                            <p class="card-text">Její zpěv zní hezky… naposledy.</p>
+                        </div>
+                        <img src="harpy1.png" alt="Harpyje" class="card-img-bottom">
+                    </div>
+                </div>
+
+                <!-- Troll -->
+                <div class="col-xl-2 col-lg-3 col-md-6 col-12">
+                    <div class="card border-2 border-success shadow-sm">
+                        <div class="card-body bg-success bg-opacity-10">
+                            <h2 class="card-title">Troll</h2>
+                            <div class="mb-2">
+                                <span class="badge bg-success">regenerace</span>
+                                <span class="badge bg-success">mostní</span>
+                            </div>
+                            <p class="card-text">Nevyjednává. Jen vybírá mýto.</p>
+                        </div>
+                        <img src="troll1.png" alt="Troll" class="card-img-bottom">
+                    </div>
+                </div>
+
+                <!-- Golem -->
+                <div class="col-xl-2 col-lg-3 col-md-6 col-12">
+                    <div class="card border-2 border-secondary shadow-sm">
+                        <div class="card-body bg-secondary bg-opacity-10">
+                            <h2 class="card-title">Golem</h2>
+                            <div class="mb-2">
+                                <span class="badge bg-secondary">kámen</span>
+                                <span class="badge bg-secondary">stráž</span>
+                            </div>
+                            <p class="card-text">Nerozumí vtipům. Ani šípům.</p>
+                        </div>
+                        <img src="golem1.png" alt="Golem" class="card-img-bottom">
+                    </div>
+                </div>
+
+                <!-- Drak -->
+                <div class="col-xl-2 col-lg-3 col-md-6 col-12">
+                    <div class="card border-2 border-danger shadow-sm">
+                        <div class="card-body bg-danger bg-opacity-10">
+                            <h2 class="card-title">Drak</h2>
+                            <div class="mb-2">
+                                <span class="badge bg-danger">boss</span>
+                                <span class="badge bg-danger">oheň</span>
+                            </div>
+                            <p class="card-text">Má poklad. Ty máš jen plán.</p>
+                        </div>
+                        <img src="dragon1.png" alt="Drak" class="card-img-bottom">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
